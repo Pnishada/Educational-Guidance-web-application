@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3
+media/
+
+# Django
+*.log
+
+# Node
+node_modules/
+/build/
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
